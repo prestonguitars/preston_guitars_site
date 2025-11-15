@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Contact | Preston Guitars</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Contact Preston Guitars to book a guitar setup, repair, or upgrade." />
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <header class="site-header">
+            <div class="container">
+                <nav class="navbar">
+                    <div class="brand">
+                        <div class="brand-logo">PG</div>
+                        <div class="brand-text">
+                            <div class="brand-name">Preston Guitars</div>
+                            <div class="brand-tagline">Repair • Setup • Tone</div>
+                        </div>
+                    </div>
+                    <div class="nav-links">
+                        <a href="index.html">Home</a>
+                        <a href="services.html">Services</a>
+                        <a href="contact.html" class="active">Contact</a>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section class="section">
+                <div class="container">
+                    <header class="section-header">
+                        <div class="section-kicker">Contact</div>
+                        <h1 class="section-title">Book a setup or repair</h1>
+                    </header>
+
+                    <div class="contact-grid">
+                        <!-- Left card: details -->
+                        <div class="contact-card">
+                            <h2>Shop details</h2>
+                            <p>
+                                Reach out with your guitar model, tuning, and what you are noticing. Preston will get
+                                back to you with a
+                                straightforward plan for getting your guitar stage ready.
+                            </p>
+
+                            <div class="contact-row">
+                                <div class="contact-label">Location</div>
+                                <div class="contact-value">
+                                    Louisville, Kentucky<br />
+                                    <span style="font-size: 0.82rem; color: var(--text-muted);">
+                                        Exact address provided after booking.
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="contact-row">
+                                <div class="contact-label">Hours</div>
+                                <div class="contact-value">
+                                    By appointment only<br />
+                                    <span style="font-size: 0.82rem; color: var(--text-muted);">
+                                        Evening and weekend slots available for working players.
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="contact-row">
+                                <div class="contact-label">Contact</div>
+                                <div class="contact-value">
+                                    <!-- Replace placeholders with his real contact when you reveal the site -->
+                                    Email: <span>preston@example.com</span><br />
+                                    Phone: <span>(555) 555-5555</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right: form (nonfunctional placeholder) -->
+                        <div class="contact-card">
+                            <h2>Send a message</h2>
+                            <p style="margin-bottom: 1rem;">
+                                This form can be wired to email or a booking system later. For now it is a simple
+                                contact form layout.
+                            </p>
+
+                            <form class="contact-form">
+                                <div class="form-field">
+                                    <label for="name">Name</label>
+                                    <input id="name" type="text" name="name" placeholder="Your name" />
+                                </div>
+                                <div class="form-field">
+                                    <label for="email">Email</label>
+                                    <input id="email" type="email" name="email" placeholder="you@example.com" />
+                                </div>
+                                <div class="form-field">
+                                    <label for="guitar">Guitar and tuning</label>
+                                    <input id="guitar" type="text" name="guitar"
+                                        placeholder="Example: 7 string in Drop A" />
+                                </div>
+                                <div class="form-field">
+                                    <label for="message">What do you need done</label>
+                                    <textarea id="message" name="message"
+                                        placeholder="Describe the issues or work you want done."></textarea>
+                                </div>
+
+                                <button type="button" class="btn btn-primary">
+                                    Submit (demo only)
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                © <span id="year"></span> Preston Guitars. All rights reserved.
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
